@@ -6,9 +6,9 @@
 
 **Station control for the Yaesu FT-710: the radio, digital modes, a station log and band conditions in one program.**
 
-<a href="https://github.com/Supergoldfish101/fascia-releases/releases/download/v0.1.81/Fascia_0.1.81_x64-setup.exe"><img src="download.svg" alt="Download Fascia for Windows" width="280"></a>
+<a href="https://github.com/Supergoldfish101/fascia-releases/releases/download/v0.1.82/Fascia_0.1.82_x64-setup.exe"><img src="download.svg" alt="Download Fascia for Windows" width="280"></a>
 
-Version 0.1.81 · Windows 10 and 11, 64-bit · 25 MB installer · [Release notes](https://github.com/Supergoldfish101/fascia-releases/releases/latest)
+Version 0.1.82 · Windows 10 and 11, 64-bit · 25 MB installer · [Release notes](https://github.com/Supergoldfish101/fascia-releases/releases/latest)
 
 <img src="radio.png" alt="Fascia's radio screen: the FT-710's scope, waterfall and controls, with the station log below" width="860">
 
@@ -25,7 +25,7 @@ Version 0.1.81 · Windows 10 and 11, 64-bit · 25 MB installer · [Release notes
 - **Digital modes.** RTTY, PSK and SSTV are built in, and **What's this signal?** names what you hear. WSJT-X, JTDX, MSHV and Decodium work beside it, with a roster, alerts and a globe.
 - **Station log.** ADIF, QRZ and LoTW, contests, and activations for POTA, SOTA and WWFF, with a map of what you've worked.
 - **PropDeck.** Band conditions, reliability maps and path forecasts by VOACAP. DXpeditions, activators, satellites and PSK Reporter on one map. Beacons, nets, the sun and moon, and lightning near you.
-- **Antennas.** Place your wires and fixed beams on a globe for the forecasts, and turn a beam through a Meridian rotator controller.
+- **Antennas.** Place your wires and fixed beams on a globe for the forecasts, and turn a beam with Meridian, `rotctld`, PstRotator and most popular rotator controllers.
 
 Use it on the desktop, or from a browser or phone.
 
@@ -68,6 +68,8 @@ Don't open a port on your router for Fascia. Use Tailscale to reach it from outs
 
 Fascia can key your transmitter. It stops transmitting when the program or browser that keyed it goes away, and after the radio's own time-out, or three minutes if that is off. Keep an antenna or dummy load connected, and stay at the station while anything can transmit.
 
+The same goes for a rotator. Those other than Meridian were tried only against pretend controllers, so watch the antenna until you have seen yours turn and stop.
+
 ## What it asks the internet for
 
 The radio, the log and the decoders work offline. PropDeck fetches its numbers and lists from the [services below](#thanks-to).
@@ -96,7 +98,7 @@ Still stuck, or found a bug? [Open an issue](https://github.com/Supergoldfish101
 Run this in PowerShell in your download folder, and compare the result with the `.sha256` file on the [release page](https://github.com/Supergoldfish101/fascia-releases/releases/latest):
 
 ```powershell
-Get-FileHash .\Fascia_0.1.81_x64-setup.exe -Algorithm SHA256
+Get-FileHash .\Fascia_0.1.82_x64-setup.exe -Algorithm SHA256
 ```
 
 ## Uninstall
@@ -115,4 +117,4 @@ The licenses of everything inside Fascia are in the `licences` folder where it i
 
 ---
 
-<sub>Fascia is independent software, not made, endorsed or supported by the radio's manufacturer. Yaesu and FT-710 are trademarks of Yaesu Musen Co., Ltd. This repository holds the installers only.</sub>
+<sub>Fascia is independent software, not made, endorsed or supported by the radio's manufacturer. Yaesu and FT-710 are trademarks of Yaesu Musen Co., Ltd. Other product names belong to their owners. This repository holds the installers only.</sub>
