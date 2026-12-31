@@ -6,9 +6,9 @@
 
 **Station control for the Yaesu FT-710: the radio, digital modes, a station log and band conditions in one program.**
 
-<a href="https://github.com/Supergoldfish101/fascia-releases/releases/download/v0.1.82/Fascia_0.1.82_x64-setup.exe"><img src="download.svg" alt="Download Fascia for Windows" width="280"></a>
+<a href="https://github.com/Supergoldfish101/fascia-releases/releases/download/v0.1.83/Fascia_0.1.83_x64-setup.exe"><img src="download.svg" alt="Download Fascia for Windows" width="280"></a>
 
-Version 0.1.82 · Windows 10 and 11, 64-bit · 25 MB installer · [Release notes](https://github.com/Supergoldfish101/fascia-releases/releases/latest)
+Version 0.1.83 · Windows 10 and 11, 64-bit · 25 MB installer · [Release notes](https://github.com/Supergoldfish101/fascia-releases/releases/latest)
 
 <img src="radio.png" alt="Fascia's radio screen: the FT-710's scope, waterfall and controls, with the station log below" width="860">
 
@@ -98,7 +98,7 @@ Still stuck, or found a bug? [Open an issue](https://github.com/Supergoldfish101
 Run this in PowerShell in your download folder, and compare the result with the `.sha256` file on the [release page](https://github.com/Supergoldfish101/fascia-releases/releases/latest):
 
 ```powershell
-Get-FileHash .\Fascia_0.1.82_x64-setup.exe -Algorithm SHA256
+Get-FileHash .\Fascia_0.1.83_x64-setup.exe -Algorithm SHA256
 ```
 
 ## Uninstall
