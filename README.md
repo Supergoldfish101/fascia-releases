@@ -6,9 +6,9 @@
 
 **Station control for the Yaesu FT-710: the radio, digital modes, a station log and band conditions in one program.**
 
-<a href="https://github.com/Supergoldfish101/fascia-releases/releases/download/v0.1.83/Fascia_0.1.83_x64-setup.exe"><img src="download.svg" alt="Download Fascia for Windows" width="280"></a>
+<a href="https://github.com/Supergoldfish101/fascia-releases/releases/download/v0.1.84/Fascia_0.1.84_x64-setup.exe"><img src="download.svg" alt="Download Fascia for Windows" width="280"></a>
 
-Version 0.1.83 · Windows 10 and 11, 64-bit · 25 MB installer · [Release notes](https://github.com/Supergoldfish101/fascia-releases/releases/latest)
+Version 0.1.84 · Windows 10 and 11, 64-bit · 25 MB installer · [Release notes](https://github.com/Supergoldfish101/fascia-releases/releases/latest)
 
 <img src="radio.png" alt="Fascia's radio screen: the FT-710's scope, waterfall and controls, with the station log below" width="860">
 
@@ -24,12 +24,12 @@ Version 0.1.83 · Windows 10 and 11, 64-bit · 25 MB installer · [Release notes
 - **Radio.** Scope and waterfall, all the controls and settings, memories, a recorder, an SWR sweep, and a CW decoder with a second engine for weak signals.
 - **Digital modes.** RTTY, PSK and SSTV are built in, and **What's this signal?** names what you hear. WSJT-X, JTDX, MSHV and Decodium work beside it, with a roster, alerts and a globe.
 - **Station log.** ADIF, QRZ and LoTW, contests, and activations for POTA, SOTA and WWFF, with a map of what you've worked.
-- **PropDeck.** Band conditions, reliability maps and path forecasts by VOACAP. DXpeditions, activators, satellites and PSK Reporter on one map. Beacons, nets, the sun and moon, and lightning near you.
+- **PropDeck.** Band conditions, reliability maps and path forecasts by VOACAP. The DX cluster, DXpeditions, activators, satellites and PSK Reporter on one map. Beacons, nets, the sun and moon, and lightning near you.
 - **Antennas.** Place your wires and fixed beams on a globe for the forecasts, and turn a beam with Meridian, `rotctld`, PstRotator and most popular rotator controllers.
 
 Use it on the desktop, or from a browser or phone.
 
-<img src="propdeck.png" alt="PropDeck in Fascia, with a world map showing the chance of a contact on 20 metres" width="860">
+<img src="propdeck.png" alt="PropDeck in Fascia, with a world map showing the chance of a contact on 20 metres, the stations heard and those of the DX cluster" width="860">
 
 ## What you need
 
@@ -74,7 +74,8 @@ The same goes for a rotator. Those other than Meridian were tried only against p
 
 The radio, the log and the decoders work offline. PropDeck fetches its numbers and lists from the [services below](#thanks-to).
 
-- **Your call sign** goes to two of them, and only after you turn them on: PSK Reporter, which also gets your grid square, and WWFF, for its list of activators.
+- **Your call sign** goes to three of them, and only after you turn them on: PSK Reporter, which also gets your grid square; WWFF, for its list of activators; and the DX cluster, which you sign in to with it.
+- **The DX cluster** isn't encrypted, whichever program you use. If yours asks for a password, don't use one you have elsewhere. A spot you send goes out worldwide under your call sign, and only when you press **Send**.
 - **QRZ and LoTW** are used only once you set them up.
 - **Lightning** near you is watched from the start, once your grid square is set. **PropDeck › Setup** turns it off, and the maps have their own switch. It is a heads-up, not a safety warning: strikes can arrive late or be missing.
 
@@ -98,7 +99,7 @@ Still stuck, or found a bug? [Open an issue](https://github.com/Supergoldfish101
 Run this in PowerShell in your download folder, and compare the result with the `.sha256` file on the [release page](https://github.com/Supergoldfish101/fascia-releases/releases/latest):
 
 ```powershell
-Get-FileHash .\Fascia_0.1.83_x64-setup.exe -Algorithm SHA256
+Get-FileHash .\Fascia_0.1.84_x64-setup.exe -Algorithm SHA256
 ```
 
 ## Uninstall
@@ -109,7 +110,7 @@ Choose **Settings → Apps → Installed apps → Fascia → Uninstall**. Your s
 
 - **Sun and space weather:** NOAA's Space Weather Prediction Center. Pictures of the sun are courtesy of NASA/SDO and the AIA, EVE, and HMI science teams; the moon is from NASA's Scientific Visualization Studio.
 - **Propagation:** [KC2G](https://prop.kc2g.com/) and the Global Ionosphere Radio Observatory for the MUF maps, and VOACAP by NTIA/ITS, in James Watson's port.
-- **On the air:** [PSK Reporter](https://pskreporter.info/) and M0LTE's live feed, [NG3K](https://www.ng3k.com/Misc/adxo.html) for the DXpeditions, [POTA](https://pota.app/), [SOTA](https://www.sota.org.uk) and [WWFF](https://wwff.co/).
+- **On the air:** [PSK Reporter](https://pskreporter.info/) and M0LTE's live feed, [NG3K](https://www.ng3k.com/Misc/adxo.html) for the DXpeditions, [POTA](https://pota.app/), [SOTA](https://www.sota.org.uk) and [WWFF](https://wwff.co/), and the operators who run the DX clusters.
 - **Satellites:** [CelesTrak](https://celestrak.org) and AMSAT.
 - **Lightning:** [Blitzortung.org](https://www.blitzortung.org) and its contributors (CC BY-SA 4.0).
 
